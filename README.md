@@ -1,5 +1,7 @@
 # **Express-Play**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 ## **项目概述**
 
 **`Express-Play`** 是一个供学习和示例演示用的项目，专为理解和掌握 Express.js 框架设计。项目通过一系列综合的示例，可以帮助开发者快速熟悉 Express.js 的各种功能和特性。
